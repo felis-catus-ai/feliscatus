@@ -655,6 +655,105 @@ footer {
     transform: translateY(0);
 }
 
+/* News / Live */
+#news {
+    min-height: auto;
+}
+
+.news-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.news-item {
+    background: var(--c-bg-light);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 8px;
+    padding: 28px 24px;
+    transition: var(--transition-standard);
+}
+
+.news-item:hover {
+    transform: translateY(-6px);
+    border-color: rgba(212, 175, 55, 0.65);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--c-text-dim);
+    font-family: var(--font-en);
+    letter-spacing: 0.08em;
+    margin-bottom: 14px;
+}
+
+.news-tag {
+    color: #fff;
+    background: linear-gradient(135deg, var(--c-red-dark), var(--c-red));
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.news-title {
+    color: var(--c-gold);
+    font-family: var(--font-ja);
+    font-size: 1.25rem;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.news-desc {
+    color: var(--c-text-dim);
+    font-size: 0.95rem;
+    line-height: 1.9;
+}
+
+.news-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--c-gold);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.5);
+    padding-bottom: 2px;
+    transition: var(--transition-standard);
+}
+
+.news-link:hover {
+    color: var(--c-text);
+    border-color: var(--c-red);
+}
+
+.sns-icon-text {
+    font-family: var(--font-en);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 26px;
+    margin-bottom: 18px;
+}
+
+.footer-links a {
+    color: var(--c-text-dim);
+    text-decoration: none;
+    transition: var(--transition-standard);
+}
+
+.footer-links a:hover {
+    color: var(--c-gold);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
     .section-title {
@@ -678,6 +777,10 @@ footer {
     }
 
     .videos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .news-list {
         grid-template-columns: 1fr;
     }
 }
