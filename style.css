@@ -655,6 +655,18 @@ footer {
     transform: translateY(0);
 }
 
+
+#contact {
+    min-height: auto;
+    text-align: center;
+}
+
+.contact-text {
+    color: var(--c-text-dim);
+    line-height: 1.9;
+    margin-bottom: 10px;
+}
+
 /* News / Live */
 #news {
     min-height: auto;
